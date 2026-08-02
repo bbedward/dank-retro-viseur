@@ -6,6 +6,8 @@ Un clic sur l'icône caméra dans la DankBar ouvre un petit popup avec le flux d
 
 *A rear-view mirror for your desktop: click the camera icon in the DankBar to open a small popup showing your live webcam feed.*
 
+![Retro Viseur](screenshot.png)
+
 ## Fonctionnalités
 
 - 📷 Flux caméra en direct dans un popup compact (16:9)
