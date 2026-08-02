@@ -36,6 +36,17 @@ Puis : Settings → Plugins → Scan for Plugins → activer **Retro Viseur** �
 ## Utilisation
 
 - **Clic** sur l'icône caméra : ouvre/ferme le rétroviseur
+- **Raccourci clavier** : le plugin expose un toggle IPC — `dms ipc call retroViseur toggle` — à binder dans ton compositeur :
+
+  ```kdl
+  // niri (config.kdl, dans un bloc binds {})
+  Mod+Shift+C hotkey-overlay-title="Retro Viseur" { spawn "dms" "ipc" "call" "retroViseur" "toggle"; }
+  ```
+
+  ```conf
+  # hyprland
+  bind = SUPER SHIFT, C, exec, dms ipc call retroViseur toggle
+  ```
 - **Double-clic** sur l'image : zoom sur la zone cliquée ; re-double-clic : dézoom
 - **Survol du popup** : affiche les boutons (inverser l'image, changer de caméra, agrandir/réduire le popup)
 - **Échap** : ferme le popup

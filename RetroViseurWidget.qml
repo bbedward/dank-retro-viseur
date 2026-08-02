@@ -1,5 +1,6 @@
 import QtQuick
 import QtMultimedia
+import Quickshell.Io
 import Quickshell.Widgets
 import qs.Common
 import qs.Services
@@ -27,6 +28,15 @@ PluginComponent {
 
     popoutWidth: (pluginData.popupWidth || 300) * (expanded ? 1.5 : 1)
     popoutHeight: 0
+
+    IpcHandler {
+        target: "retroViseur"
+
+        function toggle(): string {
+            root.triggerPopout();
+            return "RETRO_VISEUR_TOGGLED";
+        }
+    }
 
     horizontalBarPill: Component {
         DankIcon {
